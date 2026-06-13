@@ -1,17 +1,42 @@
-# financio
+## Financio
 
-A new Flutter project.
+A modern personal expense tracker application built with Flutter and Provider. Financio helps users manage income and expenses with a clean and intuitive interface.
 
-## Getting Started
+## Features
+  Add income and expense transactions
+  Balance summary card
+  Category-wise expense tracking
+  Transaction history
+  Provider state management
+  Responsive UI
+  Clean folder structure
 
-This project is a starting point for a Flutter application.
+  
+## Tech Stack
+   Flutter
+  Dart 
+  Provider
+  Material Design
 
-A few resources to get you started if this is your first Flutter project:
+  
+## Project Structure
+  lib/
+├── models/
+├── providers/
+├── screens/
+├── widgets/
+├── utils/
+└── main.dart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Future Improvements
+  Local database integration
+  Charts and analytics
+  Search and filter transactions
+  Dark mode support
+  Export reports
+  Firebase sync
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+##   Sachin Marothia
+
+## Aspiring Flutter and Android Developer passionate about building clean and scalable mobile applications.
